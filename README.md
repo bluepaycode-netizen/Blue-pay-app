@@ -1,2 +1,2 @@
 # Blue-pay-app
-https://bluepay2026.vercel.app/
+https://bluepay2026 offical400.vercel.app/
